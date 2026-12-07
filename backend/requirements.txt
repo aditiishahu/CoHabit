@@ -1,0 +1,3 @@
+cd C:\Users\shahu\OneDrive\Desktop\CoHabit\backend
+venv\Scripts\activate
+pip freeze > requirements.txt
